@@ -1,0 +1,102 @@
+/* Fundo geral */
+body {
+    background-color: #0d1f23;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Limite da largura, estilo de app mobile */
+#app-container {
+    max-width: 420px;
+    background-color: #0d1f23;
+    min-height: 100vh;
+    border-radius: 20px;
+}
+
+/* Avatar */
+#avatar-img {
+    width: 45px;
+    height: 45px;
+}
+
+/* Ícone do topo */
+#icon-notification {
+    color: #d0f3f3;
+}
+
+/* Card principal - Saldo Atual */
+#card-saldo {
+    background-color: #20e0e0;
+    color: #000;
+    border-radius: 16px;
+    border: none;
+}
+
+/* Cards pequenos (Recebidos / Gastos / Investido) */
+.info-card,
+#card-recebidos,
+#card-gastos,
+#card-investido {
+    background-color: #122c30 !important;
+    border-radius: 16px !important;
+    color: #fff;
+    border: none;
+}
+
+/* Ícones nos cards */
+#card-recebidos i {
+    color: #33e0ff;
+}
+
+#card-gastos i {
+    color: #ff4d4d;
+}
+
+#card-investido i {
+    color: #2ecc71;
+}
+
+/* Card da saída mais recente */
+#card-recente {
+    background-color: #122c30;
+    border-radius: 16px;
+    border: none;
+}
+
+/* Valor negativo */
+#valor-negativo {
+    color: #ff5252;
+}
+
+/* Link “Ver tudo” */
+#link-ver-tudo {
+    color: #1ee0e0;
+    font-weight: 500;
+}
+
+/* Botão adicionar gasto */
+#btn-add-gasto {
+    background-color: #20e0e0;
+    color: #000;
+    font-weight: 600;
+    padding: 14px;
+    border-radius: 14px;
+    border: none;
+}
+
+/* Menu inferior */
+#menu-bottom {
+    background-color: #122c30;
+    border-radius: 24px 24px 0 0;
+}
+
+#menu-bottom i {
+    color: #c5f2f2;
+}
+
+/* Remover bordas dos cards Bootstrap */
+.card {
+    border: none !important;
+}
+
+

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - NeoPay</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS externo para ajustes finos -->
+    <link rel="stylesheet" href="./styles.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+<body>
+
+<div class="container py-3" id="app-container">
+
+    <!-- Header -->
+    <div class="d-flex align-items-center justify-content-between mb-4">
+        <div class="d-flex align-items-center gap-2">
+            <img src="./assets/fotos.jpeg" class="rounded-circle" id="avatar-img">
+            <h5 class="m-0">Olá, Simara</h5>
+        </div>
+        <i class="bi bi-bell fs-4" id="icon-notification"></i>
+    </div>
+
+    <!-- Card Saldo Atual -->
+    <div class="card p-3 mb-4" id="card-saldo">
+        <div class="d-flex justify-content-between align-items-center">
+            <span>Saldo Atual</span>
+            <i class="bi bi-eye-slash"></i>
+        </div>
+        <h2 class="fw-bold mt-2">R$ 15.780,50</h2>
+    </div>
+
+    <!-- Cards Recebidos / Gastos -->
+    <div class="row g-3 mb-4">
+
+        <div class="col-6">
+            <div class="card p-3 text-white" id="card-recebidos">
+                <i class="bi bi-arrow-up fs-3"></i>
+                <p class="m-0">Recebidos</p>
+                <h6 class="fw-bold">R$ 7.500,00</h6>
+            </div>
+        </div>
+
+        <div class="col-6">
+            <div class="card p-3 text-white" id="card-gastos">
+                <i class="bi bi-arrow-down fs-3"></i>
+                <p class="m-0">Gastos</p>
+                <h6 class="fw-bold">R$ 1.850,75</h6>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Valor Investido -->
+    <div class="card p-3 mb-4 text-white" id="card-investido">
+        <i class="bi bi-graph-up-arrow fs-3"></i>
+        <p class="m-0">Valor Investido</p>
+        <h6 class="fw-bold">R$ 5.200,00</h6>
+    </div>
+
+    <!-- Saída mais recente -->
+    <div class="d-flex justify-content-between align-items-center mb-2">
+        <h6 class="m-0">Saída mais recente</h6>
+        <a href="#" class="small" id="link-ver-tudo">Ver Tudo</a>
+    </div>
+
+    <div class="card p-3 mb-4" id="card-recente">
+        <div class="d-flex align-items-center gap-3">
+            <i class="bi bi-music-note fs-3"></i>
+            <div>
+                <p class="m-0">Assinatura Spotify</p>
+                <small>Hoje</small>
+            </div>
+            <span class="ms-auto fw-bold" id="valor-negativo">- R$ 21,90</span>
+        </div>
+    </div>
+
+    <!-- Botão Adicionar Gasto -->
+    <button class="btn w-100 mb-5" id="btn-add-gasto">+ Adicionar gasto</button>
+
+    <!-- Menu inferior -->
+    <div class="d-flex justify-content-around text-center py-3" id="menu-bottom">
+        <i class="bi bi-house fs-4"></i>
+        <i class="bi bi-credit-card fs-4"></i>
+        <i class="bi bi-search fs-4"></i>
+        <i class="bi bi-person fs-4"></i>
+        <i class="bi bi-gear fs-4"></i>
+    </div>
+
+</div>
+
+</body>
+</html>
